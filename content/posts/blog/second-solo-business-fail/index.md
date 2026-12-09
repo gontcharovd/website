@@ -31,18 +31,34 @@ The videos were greatly appreciated by both community members and the UMH, and t
 
 I've been a longtime follower of Jonathan Stark and in that year decided to finally pull the trigger and become part of his paid Ditcherville community. Shortly after sending my introduction post in the group chat, I received a notification from a guy called Luke - who had a similar background to mine. We both were solopreneurs in the metallurgical industry[^4], both working on digital transformation and Industry 4.0 topics, and even had eerily similar interests outside of work.
 
-I introduced Luke to the United Manufacturing Hub
+I introduced Luke to the United Manufacturing Hub[^5] and he quickly became hooked as well. At the time of writing, he's leveraging that technology at a dozen clients. We met up for a virtual coffee soon after and got along really well. I went to visit Luke in Vienna in December 2024 and around Christmas we delivered a joint UMH-solution for one of his clients in Amsterdam. I really appreciating working with him as this was the first income I had since my German freelancing fund money ended in August.
 
 # Becoming a Digital Nomad
 
+As if starting a business wasn't hard enough, I decided to uproot my personal life as well. I cancelled my rent in Berlin and switched to a fully nomadic existence. From now on, I would live exclusively in Airbnb's across various European capitals, changing my location whenever I wanted - about every month. Looking back, I've travelled all the way from Istanbul to Stockholm, pausing in Warsaw, Prague, Lisbon, Amsterdam - you name it. It was an amazing thrill, but complicated the building of my business quite a bit.
 
+The main issue was that I was now fully remote but wanted to serve clients I could align with culturally, i.e. manufacturers in the Benelux and DACH. Installing the UMH was something that required at least some on-site work, and here I was: drinking Espresso on the sunny streets of Rome.
+
+After Rome came Lyon, France. I distinctly remember the feeling of reality sinking in: I had no income since August, it's now November, and cold. I was sitting in my tiny Airbnb wearing thick woolen socks figuring out what to do. Instead of picking up the phone and making some cold calls to drum up business, I had the *brilliant* idea to go study in the library. "If only I could improve my Microsoft Azure skills," surely someone would hire me! I don't even know what drew me to Azure... Didn't I set out to implement the UMH? In retrospect, I realized I used technology study as a means of procrastination and escapism. It feels productive to master new concepts. My mood quickly soured. I vividly remember walking home from buying a croissant - with my savings, as I had no new income. I walked past a beggar who asked me if I could spare some change. As I brushed him off and kept walking, it hit me: "wait a minute, this man earned more money today than I did in the last three months!" That didn't feel good at all.
+
+Luckily, Luke invited me to collaborate on a project around Christmas (see above). This earned me a few thousand euro's which allowed me to relax for a bit and reevaluate my position. At this time, I still wasn't properly prospecting... Finally, I realized that finding work is *hard* and, defeated, decided to float my CV in front of a couple of recruiters. 
+
+# A Second Wind(mill)
+
+Lo-and-behold, shortly after New Year's when I was walking on the snowy streets of Prague, I received an email from HAYS. They were looking for a data engineer that could
 
 # Looking Back in Retrospect
 
-It's hard to build a business when you're travelling full-time.
+* It's hard to build a business when you're travelling full-time.
+* Torn between Databricks and UMH.
+* Focusing too hard on tech instead of solving a business problem.
+* Good: No longer a lone wolf marketing, community, joint-cooperation.
+* Good: started a podcast
+* Bad: comparing myself to other data engineers.
 
 
 [^1]: The main innovation of a UNS is the idea of connecting your Programmable Logic Controllers (PLCs) in real-time via MQTT to a single source of truth (MQTT broker) and organize the data in a so-called "semantic hierarchy". This is just a fancy way of organizing your data in a hierarchy of enterprise > plant > line > machine > sensor tag.
 [^2]: Can you spot the mistake I'm making her? For the second time!
 [^3]: This was in 2023, when GenAI-produced text was still obvious to recognize, so I actually wrote those articles myself.
 [^4]: Me in process manufacturing and Luke in discrete manufacturing. Read about him [here]().
+[^5]: If my memory serves.
