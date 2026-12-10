@@ -1,5 +1,6 @@
 ---
 title: "Exploring Soda Data Quality Testing on Databricks"
+slug: "exploring-soda-data-quality-framework"
 date: 2025-02-14T10:08:53+01:00
 categories: 
  - Blog
@@ -148,7 +149,7 @@ What I *don't* like:
 * Financial cost[^2]
 * Not very mature product yet[^3]
 
-[^1]: Soda Core [documentation](https://docs.soda.io/soda-core/overview-main.html)
+[^1]: Soda Core [documentation](https://github.com/sodadata/soda-core)
 [^2]: Even though the cost is low, it still has to go through a lengthy procurement process.
 [^3]: I spotted some errors and typos in the documentation.
 

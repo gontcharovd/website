@@ -1,5 +1,6 @@
 ---
 title: "My First Failed Solopreneurship Business"
+slug: "first-solo-business-fail"
 date: 2026-12-09T10:08:53+01:00
 categories: 
  - Blog

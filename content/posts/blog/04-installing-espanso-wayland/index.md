@@ -1,5 +1,6 @@
 ---
 title: "Installing Espanso on Void Linux with Gnome on Wayland"
+slug: "installing-espanso-wayland"
 date: 2025-05-23T22:12:19+02:00
 categories: 
  - Blog

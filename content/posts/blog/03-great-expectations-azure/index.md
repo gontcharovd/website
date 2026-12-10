@@ -1,5 +1,6 @@
 ---
 title: "Hosting Great Expectations Data Docs on Azure Blob Storage"
+slug: "great-expectations-azure"
 date: 2025-02-20T18:17:42+01:00
 categories: 
  - Blog
@@ -12,11 +13,10 @@ tags:
 # Resources
 
 * Check out the complete code on [GitHub](https://github.com/gontcharovd/great_expectations_azure).
-* Browse the GX Data Doc on [Azure Blob Storage](https://gxstorageacc.blob.core.windows.net/$web/index.html).
 
 # Use Case
 
-Last week I [explored Soda as a data quality testing framework](https://gontcharov.eu/posts/exploring-soda-data-quality-framework/#use-case) for my large enterprise client. This week I'm exploring a more mature alternative called [Great Expectations](https://greatexpectations.io/) or GX in short.
+Last week I [explored Soda as a data quality testing framework](/posts/blog/exploring-soda-data-quality-framework/#use-case) for my large enterprise client. This week I'm exploring a more mature alternative called [Great Expectations](https://greatexpectations.io/) or GX in short.
 
 GX generates neat HTML reports called [Data Docs](https://docs.greatexpectations.io/docs/0.18/reference/learn/terms/data_docs/) that give an overview of your data quality test results. The client wants to share these reports with the team - but not with the world! As the client is already using Azure, hosting the report files on Azure Blob Storage seems like a good solution.
 
@@ -82,7 +82,7 @@ I think the result looks pretty neat. The *index.html* along with the other file
 
 ![](container.png)
 
-The final result can be accessed by anyone on the internet [here](https://gxstorageacc.blob.core.windows.net/$web/index.html#). We see that five GX runs have been made, resulting in five Validation Results.
+The final result was publicly accessible as a static website on Azure Blob Storage (the storage account has since been taken down). We see that five GX runs have been made, resulting in five Validation Results.
 
 ![](report.png)
 
@@ -90,7 +90,7 @@ Note how the Expectation Suites tab gives more information about the Expectation
 
 # Conclusion
 
-Overall, I quite like the Great Expectations framework so far. Comparing it to [Soda Core](https://gontcharov.eu/posts/exploring-soda-data-quality-framework/#use-case) there's a couple of points I prefer about GX:
+Overall, I quite like the Great Expectations framework so far. Comparing it to [Soda Core](/posts/blog/exploring-soda-data-quality-framework/#use-case) there's a couple of points I prefer about GX:
 
 1. GX has more open-source features, e.g. Data Docs.
 2. Although GX is more convoluted, the organization of Expectations into Suites allows to maintain order as the project grows.

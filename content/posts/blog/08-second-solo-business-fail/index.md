@@ -1,5 +1,6 @@
 ---
 title: "My Second Failed Solopreneurship Business"
+slug: "second-solo-business-fail"
 date: 2026-12-10T10:08:53+01:00
 categories: 
  - Blog
@@ -11,7 +12,7 @@ draft: true
 
 # Discovering the Unified Namespace
 
-After my [first failed solopreneurship business](https://gontcharov.eu/content/posts/blog/first-solo-business-fail) I hadn't quite had enough.
+After my [first failed solopreneurship business](/posts/blog/first-solo-business-fail/) I hadn't quite had enough.
 
 I was again a year and a half into my data engineering job at the aluminium recycler, Novelis, when I started to feel the itch. It's the job I first came in contact with Databricks and fell in love with the platform. I loved leveraging my previous PySpark experience to build data pipelines that processed large amounts of industrial data from our manufacturing process. Alas, it didn't take me long to grow dissatisfied with this job, for two reasons. 
 

@@ -1,5 +1,6 @@
 ---
 title: "Rebuilding SaaS Solutions in Databricks"
+slug: "replacing-saas-databricks"
 date: 2026-08-09T19:36:34+02:00
 draft: false
 ---

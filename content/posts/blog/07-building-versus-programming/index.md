@@ -1,5 +1,6 @@
 ---
 title: "Building Versus Programming"
+slug: "building-versus-programming"
 date: 2026-12-09T10:08:53+01:00
 categories: 
  - Blog

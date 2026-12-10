@@ -1,5 +1,6 @@
 ---
 title: "Developing a Qtile VPN Widget"
+slug: "qtile-vpn-widget"
 date: 2025-02-13T18:01:26+01:00
 categories: 
  - Blog
@@ -11,7 +12,7 @@ I often work from WeWork, which is a public co-working space with a shared WIFI-
 
 # Securing my connection
 
-For security and privacy reasons, I therefore work behind a VPN. I purchased an [AirPVN](https://airvpn.org/) subscription and configured it as an OpenVPN connection in NetworkManager[^1]:
+For security and privacy reasons, I therefore work behind a VPN. I purchased an [AirVPN](https://airvpn.org/) subscription and configured it as an OpenVPN connection in NetworkManager[^1]:
 
 ![](nmtui.png)
 *NetworkManager's terminal user interface `nmtui`*
