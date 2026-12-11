@@ -7,7 +7,7 @@ I'm Denis Gontcharov. I work as a Business Development Representative at Databri
 
 # Summary
 
-I spent over six years working with industrial data and control systems before moving into my current sales role. In my last role before Databricks, I was an independent data engineer: I helped data product owners in manufacturing and energy bring time series data from SCADA systems into Azure Databricks. I hold a degree in Materials Engineering from KU Leuven in Belgium.
+Before joining Databricks I was as independent data engineer helping data product owners in manufacturing and energy with ingesting time series data from SCADA systems into Azure Databricks. I've worked over six years with industrial data and control systems before transitioning into my current sales role. I hold a degree in Materials Engineering from KU Leuven in Belgium.
 
 After work, I enjoy building solutions on Databricks that improve my sales performance on the job. Although I'm no longer a professional data engineer, I'm passionate about leveraging the power of data to create insights that increase my sales, and sharing these solutions with my team at Databricks.
 
