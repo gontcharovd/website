@@ -1,6 +1,5 @@
 ---
 title: "About"
-description: "Denis Gontcharov is a Business Development Representative at Databricks in Amsterdam. He writes a newsletter on using data and AI to help BDRs prospect smarter."
 ---
 
 I'm Denis Gontcharov. I work as a Business Development Representative at Databricks in Amsterdam.
