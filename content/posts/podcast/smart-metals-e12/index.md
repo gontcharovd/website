@@ -1,29 +1,48 @@
 ---
-title: "🎧 Smart Metals Podcast E12: Navigating the Future of Factory Connectivity with Russ Waddell"
+title: "🎧 Smart Metals Podcast E12: From the Shop Floor to the Cloud: AI in Metal Manufacturing"
 slug: "smart-metals-e12"
-date: 2025-01-13T09:41:22+02:00
+aliases:
+ - /posts/podcast/smart-metals-e13/
+date: 2025-01-31T09:41:22+02:00
 categories:
  - Podcast
 Tags:
- - Digital Transformation
+ - Azure
 ---
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/64HLGtorBxdKvTqVmB3pdo?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/74ILb5BmIkNeHryuaokZrc?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
-This week at Smart Metals Podcast, we, the hosts Denis Gontcharov and Luke van Enkhuizen, had a fascinating conversation about the future of factory connectivity with Russ Waddell, an expert in industrial connectivity.
+ In this episode of the Smart Metals Podcast Denis and I, dive into the topic of transferring shop floor data to the cloud and leveraging AI for predictive maintenance and other use-cases in the metals industry.
 
-We explored the challenges of integrating manufacturing systems, the importance of cultural and technological shifts, and how to leverage AI and data science to unlock the full potential of manufacturing processes.
+We discuss essential components like the Unified Namespace (UNS) and Data-Centric AI, highlighting why smaller manufacturers shouldn’t shy away from cloud technology.
 
-We delved deeper into topics like the evolution of industrial connectivity, unified namespaces, and strategies for starting your digital transformation journey. If your current challenge is connecting your manufacturing systems, scaling digital projects, or understanding how to use your data effectively, then listen to this episode when you have a moment.
+We also break down common misconceptions about AI, particularly for SMBs, and explore the benefits of cloud services.
+You’ll hear a step-by-step approach to implementing predictive maintenance and get practical advice on how to start using AI-driven insights—without excessive costs or complexity.
+
+If you're a manufacturer looking to make data-driven decisions, optimize maintenance strategies, and leverage AI in a practical, actionable way, this episode is a must-listen.
 
 # Notable Quotes
 
-> “If you could just see the data in all of your industrial controllers… Imagine what you could do with that. Everything else we talk about comes back to your favorite use case for that data.” – Russ Waddell
+Notable Quotes:
 
-> “When we talk about factory connectivity, everyone has a different definition. A machine maker, a software seller, or someone on the factory floor will all see it differently. That’s why it’s so important to have conversations like this to get a clearer picture.” – Luke van Enkhuizen
+> "We always break it down into having a solid data infrastructure and having a solid data strategy. And both of these concepts can be summarized with two words respectively: the Unified Namespace and Data-Centric AI." – Denis Gontcharov
 
-> “AI has created a major use case for having all the data in one place. That’s why connectivity is more relevant than ever.” – Denis Gontcharov
+> "Very often, we talk about AI and especially cloud, and smaller manufacturers think, ‘Oh, that’s something for enterprises.’ The goal today is to dispel this myth and tell you that the cloud is far more accessible than you may imagine." – Denis Gontcharov
 
-> “AI is clearly the next step after basic monitoring and predictive analytics. But it needs clean, accessible inputs. The cleaner the data, the more time your team can spend on building algorithms instead of copying and pasting from CSV files.” – Russ Waddell
+> "Preventive maintenance is like going to the gym and eating healthy to avoid getting sick, while predictive maintenance is like wearing a smartwatch that warns you when you’re about to have a health issue." – Luke van Enkhuizen
 
-> “When you step into some manufacturing facilities, it feels like you’re back in the 80s or 90s. That’s not just a technology problem—it’s a cultural one. Companies need to learn what’s possible and build small-scale successes to see the potential.” – Luke van Enkhuizen
+> "If we’re just copying our existing systems to the cloud, why would anyone use them there instead of on-premises? We have to provide them with something better—something with more context, better-organized data, and real insights." – Denis Gontcharov
+
+> "The cloud is not just a place to store data; it’s a new way of organizing infrastructure. If we’re just renting a big computer in the cloud and copying all our applications, we’re not using the cloud in the right way." – Denis Gontcharov
+
+> "Manufacturers shouldn’t fear the cloud—it’s not just for enterprises. Because of its pay-as-you-go structure, it’s surprisingly affordable and far more flexible than building your own data center." – Denis Gontcharov
+
+> "AI equals model plus data. The old way focused on tweaking the model, but today, improving the data itself—what we call Data-Centric AI—often leads to better results." – Denis Gontcharov
+
+> "If someone comes to your factory and says, ‘We have the perfect solution for you, and it costs six digits,’ you should probably walk the other way." – Luke van Enkhuizen
+
+# Relevant Links:
+
+* 🔗 Follow the show: https://smartmetals.transistor.fm/
+* 🔗 About Denis Gontcharov: https://gontcharov.eu/
+* 🔗 About Luke van Enkhuizen: https://vanenkhuizen.com/
