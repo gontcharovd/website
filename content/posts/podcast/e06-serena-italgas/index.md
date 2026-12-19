@@ -13,7 +13,7 @@ This time I had the pleasure of inviting Serena Delli to discuss how she deploye
 
 Is your team getting buried under a pile of ServiceNow tickets with fuzzy descriptions and unclear objectives? Find out how you can automate some of that mind numbing work!
 
-<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless="" src="https://share.transistor.fm/e/520baad0"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/57TibtsQsOleiJrlUfWZXr?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ## My favorite notes
 

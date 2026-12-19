@@ -14,7 +14,7 @@ Exactly one month ago I published the first episode of my Watts in Your Data Pod
 
 In the most recent episode, I had the pleasure of inviting guest speaker Thomas Dhollander, co-founder of Timeseer.AI. Together we explored critical challenges in industrial time series data reliability and observability.
 
-<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless="" src="https://share.transistor.fm/e/7cc3dc6a"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/4p6XRfXOhJCMVzsLkFeMF2?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 # Key takeaways:
 

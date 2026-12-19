@@ -17,7 +17,7 @@ Despite technological advances, we're wrestling with old problems: the challenge
 
 Listen to the podcast here:
 
-<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless="" src="https://share.transistor.fm/e/7c15c210"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/37zLlNa446ZpHVHzdWQ0Nr?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 # Key Ideas:
 

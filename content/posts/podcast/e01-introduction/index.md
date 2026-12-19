@@ -8,9 +8,9 @@ tags:
  - Data Quality
 ---
 
-<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless="" src="https://share.transistor.fm/e/dc4005d2"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/73VfLz6QfKMpXTq0fXVcfJ?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 Welcome to my podcast! In this very first episode I introduce the topics of this podcast and explain my background in data.
 
-* [Follow the show](https://gontcharovd.transistor.fm/)
+* [Follow the show](https://open.spotify.com/show/4xv8TQJyd6uD9tafqpTlWn)
 * [About Denis Gontcharov](https://gontcharov.eu/)

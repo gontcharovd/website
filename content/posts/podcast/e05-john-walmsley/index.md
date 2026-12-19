@@ -13,7 +13,7 @@ In this episode of the Watts in Your Data Podcast, I talk with with John Walmsle
 
 John brings experience from semiconductors to medical devices to AI in heavy industry. The conversation covers three levels of industrial AI: continuous monitoring, multi-sensor analysis, and autonomous optimization. Using aluminum industry examples, we explore why AI projects get stuck in pilot phase and what it takes to scale solutions enterprise-wide.
 
-<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless="" src="https://share.transistor.fm/e/6614228d"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/6sZ29Q1Zb9FiXRdTfKZW0s?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 # Notable Quotes
 

@@ -19,7 +19,7 @@ Topics include:
 
 Listen to the podcast here:
 
-<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless="" src="https://share.transistor.fm/e/d0c8ddda"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/1yoKk5lDvoVe3RTgMrUN4J?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 Or watch the video version on YouTube:
 
